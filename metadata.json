@@ -1,0 +1,7 @@
+{
+  "name": "SA-SA Travel Agency",
+  "description": "A high-performance India-only travel agency application with real-time bookings, AI-powered recommendations, and administrative controls.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
